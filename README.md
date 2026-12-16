@@ -1,7 +1,32 @@
-# stephaniealvarado.github.io
+# Garden Valley Game Engine
 
-The repo created to be able to create a github pages site
+Plant enough food to survive!
 
-# 30-second progress video
+Link to trailer: https://drive.google.com/file/d/10DE5qY9PJmE-j1DTOrG5fsCAFGKiP76R/view?usp=sharing
 
-Link: https://drive.google.com/file/d/1Lv9KYFz2K5i-q2bUzgvCzqN4hH6o5UiI/view?usp=sharing
+## Photos
+
+<img width="633" height="545" alt="Screenshot 2026-12-16 at 11 46 53 AM" src="https://github.com/user-attachments/assets/74b86d49-afeb-4b18-868a-658c5c3e607e" />
+
+<img width="633" height="545" alt="Screenshot 2026-12-16 at 11 47 19 AM" src="https://github.com/user-attachments/assets/f36ec702-6fc7-4115-a186-44671c748f5d" />
+
+<img width="633" height="545" alt="Screenshot 2026-12-16 at 11 47 48 AM" src="https://github.com/user-attachments/assets/1461b8b3-dcee-45cd-a538-6700ca863467" />
+
+
+## Documentation
+
+## Engine Architecture 
+
+## Game Build
+
+Link: https://github.com/Fall26BuildingGameEngines/finalproject-stephaniealvarado/tree/main/PSET
+
+To run on Mac, install sdl3 and then run dub in the terminal. 
+
+## Post Mortem
+
+Overall I enjoyed learning how to build a simple game with levels and objectives. The goal was to build a data-driven engine with a game loop, scenes, and scripts which I think I focused on too much instead of also giving some focus to the display. I could've had a cooler background for some events. I would've planned the architecture first as well instead of writing a lot of code just to undo a lot of it afterwards. I would've added the scripting earlier which would've made things easier and added more layers to the game such as crops growing with water or music playing at different moments. With 8 more weeks I would've tried to implement a GUI editor like I've done in an object-oriented programming class with buttons in the game. 
+
+
+
+
