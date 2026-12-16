@@ -15,13 +15,17 @@ Link to trailer: https://drive.google.com/file/d/10DE5qY9PJmE-j1DTOrG5fsCAFGKiP7
 
 ## Documentation
 
+[Open here.](https://stephaniealvarado.github.io/Engine/docs/app.html)
+
 ## Engine Architecture 
+
+
 
 ## Game Build
 
-Link: https://github.com/Fall26BuildingGameEngines/finalproject-stephaniealvarado/tree/main/PSET
+[Open here.](https://github.com/stephaniealvarado/stephaniealvarado.github.io/tree/01cd74b93a71640d84e352ce5fb8282e9a4498fb/Engine)
 
-To run on Mac, install sdl3 and then run dub in the terminal. 
+To run on Mac, first download and cd inside the Engine folder. Then, install sdl3 and then run dub in the terminal. 
 
 ## Post Mortem
 
