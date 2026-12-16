@@ -19,7 +19,7 @@ Link to trailer: https://drive.google.com/file/d/10DE5qY9PJmE-j1DTOrG5fsCAFGKiP7
 
 ## Engine Architecture 
 
-
+<img width="928" height="492" alt="Screenshot 2026-12-16 at 4 49 10 PM" src="https://github.com/user-attachments/assets/dc1e8618-06ed-4bb5-a4b0-fb35db96df55" />
 
 ## Game Build
 
