@@ -2,7 +2,7 @@
 
 Plant enough food to survive!
 
-Link to trailer: https://drive.google.com/file/d/10DE5qY9PJmE-j1DTOrG5fsCAFGKiP76R/view?usp=sharing
+[Link to trailer!](https://drive.google.com/file/d/10DE5qY9PJmE-j1DTOrG5fsCAFGKiP76R/view?usp=sharing)
 
 ## Photos
 
@@ -29,7 +29,9 @@ To run on Mac, first download and cd inside the Engine folder. Then, install sdl
 
 ## Post Mortem
 
-Overall I enjoyed learning how to build a simple game with levels and objectives. The goal was to build a data-driven engine with a game loop, scenes, and scripts which I think I focused on too much instead of also giving some focus to the display. I could've had a cooler background for some events. I would've planned the architecture first as well instead of writing a lot of code just to undo a lot of it afterwards. I would've added the scripting earlier which would've made things easier and added more layers to the game such as crops growing with water or music playing at different moments. With 8 more weeks I would've tried to implement a GUI editor like I've done in an object-oriented programming class with buttons in the game. 
+Overall I enjoyed building a game with levels and objectives. While I initially had many ideas for where to take a farm survival game, a lot of features took longer than I expected. Moving code from main to scenes made the game easier to extend and keeping my original pixel art meant I could make the valley as pretty as I wanted. There is a lot of customization the player can take, however since other tiles decorate the valley and don't affect food count, I could've made it so other tiles interact with each other more. 
+Some possible improvements: I focused too much on the game loop, scenes, and scripts instead of also giving some focus to the display. I could've had a cooler background for some events, and initially I thought of adding a backstory to the farmer (player) but then it would've added more complex layers to the existing purpose. I would've planned the architecture first as well instead of writing a lot of code just to undo a lot of it afterwards. I wish I could've added more layers to the game such as crops growing with water or music playing at different scenes. With 8 more weeks, I would've tried to implement a GUI editor with buttons for the game as well. 
+I would like to add onto this game, especially adding more of an incentive to pass the levels other than simply not surviving. Perhaps each level could unlock a different backstory, or there could be a villain that destroys the crops, I don't know yet. However, it's definitely something I look forward to adding to over winter break before spring classes begin.
 
 
 
